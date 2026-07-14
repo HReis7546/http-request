@@ -1,0 +1,18 @@
+info:
+  name: pergunta08
+  type: http
+  seq: 1
+
+http:
+  method: PUT
+  url: https://jsonplaceholder.typicode.com/posts/1
+  body:
+    type: json
+    data: '{"id":1,"title":"novo titulo","body":"novo body","userId":1}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
